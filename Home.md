@@ -54,55 +54,55 @@ Safety and Security Constraints: Since the website is intended for the authentic
 
 # 3.	REQUIREMENTS
 ## 3.1 Functional Requirements:
-### i.	As a user 
-I want to login
-So that, I can access the site and shop for products
-Confirmation/Acceptance:
-•	Input a unique Username and Password.
-•	If the input is correct then a confirmation message should be sent and a welcome homepage comes in.
-•	If the required information is not in the websites database system the user can be redirected to forgot password or signup page to add the information manually.
+### i.	As a user
+<br/>I want to login
+<br/>So that, I can access the site and shop for products
+<br/>Confirmation/Acceptance:
+<br/>•	Input a unique Username and Password.
+<br/>•	If the input is correct then a confirmation message should be sent and a welcome homepage comes in.
+<br/>•	If the required information is not in the websites database system the user can be redirected to forgot password or signup page to add the information manually.
 ### ii.	As a user 
-I want to signup
-So that, I can register myself and shop for products in the site
-Confirmation/Acceptance:
-•	Input Full Name, Date of Birth, Address, Contact number, Email Address.
-•	Notification will be sent to the mail address for Identification.
-•	Add username which would automatically send some suggestions and exception message if a similar username exists.
+<br/>I want to signup
+<br/>So that, I can register myself and shop for products in the site
+<br/>Confirmation/Acceptance:
+<br/>•	Input Full Name, Date of Birth, Address, Contact number, Email Address.
+<br/>•	Notification will be sent to the mail address for Identification.
+<br/>•	Add username which would automatically send some suggestions and exception message if a similar username exists.
 
 ### iii.	As a user 
-I want to keep track of my cart
-So that, I can add/delete/see items that I want to buy before paying
-Confirmation/Acceptance:
-•	User can select items from the available options.
-•	User can then view cart to see all the selected items.
-•	Users can also update/delete items and amount from the cart page.
-•	Price of each item also given in cart page.
+<br/>I want to keep track of my cart
+<br/>So that, I can add/delete/see items that I want to buy before paying
+<br/>Confirmation/Acceptance:
+<br/>•	User can select items from the available options.
+<br/>•	User can then view cart to see all the selected items.
+<br/>•	Users can also update/delete items and amount from the cart page.
+<br/>•	Price of each item also given in cart page.
 
 ### iv.	As a user
-I want to see the total sum of products
-So that, decide whether to continue with the purchase of the product/s
-Confirmation/Acceptance:
-•	User can see the final price before proceeding to pay.
-•	On the cart page, users can also see the number of items selected for purchase.
-•	User can see an updated total price with the addition/removal of a greater number of the same items on the cart page.
-•	User can continue to the billing section and shipping address while seeing the final price of the cart. 
+<br/>I want to see the total sum of products
+<br/>So that, decide whether to continue with the purchase of the product/s
+<br/>Confirmation/Acceptance:
+<br/>•	User can see the final price before proceeding to pay.
+<br/>•	On the cart page, users can also see the number of items selected for purchase.
+<br/>•	User can see an updated total price with the addition/removal of a greater number of the same items on the cart page.
+<br/>•	User can continue to the billing section and shipping address while seeing the final price of the cart. 
 
 ### v.	As a user
-I want to set my shipping address
-So that I can get the products delivered to my home
-Confirmation/Acceptance:
-•	User inputs exact shipping details.
-•	User revises the total receipt.
-•	User proceeds to checkout.
+<br/>I want to set my shipping address
+<br/>So that I can get the products delivered to my home
+<br/>Confirmation/Acceptance:
+<br/>•	User inputs exact shipping details.
+<br/>•	User revises the total receipt.
+<br/>•	User proceeds to checkout.
 
 ### vi.	As a user
-I want to set my billing information
-So that I can complete the product delivery by completing payment
-Confirmation/Acceptance:
-•	User chooses method of payment from selected options.
-•	User inputs payment details.
-•	User completes payment.
-•	User receives an email confirmation and a digital receipt.
+<br/>I want to set my billing information
+<br/>So that I can complete the product delivery by completing payment
+<br/>Confirmation/Acceptance:
+<br/>•	User chooses method of payment from selected options.
+<br/>•	User inputs payment details.
+<br/>•	User completes payment.
+<br/>•	User receives an email confirmation and a digital receipt.
 
 ## 3.2 Non-Functional requirements:
 •	Security: It must be taken care to prevent fraudulent or unauthorized access.
