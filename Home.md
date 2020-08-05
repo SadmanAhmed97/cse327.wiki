@@ -50,14 +50,14 @@ Safety and Security Constraints: Since the website is intended for the authentic
 
 # 3.	REQUIREMENTS
 ## 3.1 Functional Requirements:
-i.	As a user 
+### i.	As a user 
 I want to login
 So that, I can access the site and shop for products
 Confirmation/Acceptance:
 •	Input a unique Username and Password.
 •	If the input is correct then a confirmation message should be sent and a welcome homepage comes in.
 •	If the required information is not in the websites database system the user can be redirected to forgot password or signup page to add the information manually.
-ii.	As a user 
+### ii.	As a user 
 I want to signup
 So that, I can register myself and shop for products in the site
 Confirmation/Acceptance:
@@ -65,7 +65,7 @@ Confirmation/Acceptance:
 •	Notification will be sent to the mail address for Identification.
 •	Add username which would automatically send some suggestions and exception message if a similar username exists.
 
-iii.	As a user 
+### iii.	As a user 
 I want to keep track of my cart
 So that, I can add/delete/see items that I want to buy before paying
 Confirmation/Acceptance:
@@ -74,7 +74,7 @@ Confirmation/Acceptance:
 •	Users can also update/delete items and amount from the cart page.
 •	Price of each item also given in cart page.
 
-iv.	As a user
+### iv.	As a user
 I want to see the total sum of products
 So that, decide whether to continue with the purchase of the product/s
 Confirmation/Acceptance:
@@ -83,7 +83,7 @@ Confirmation/Acceptance:
 •	User can see an updated total price with the addition/removal of a greater number of the same items on the cart page.
 •	User can continue to the billing section and shipping address while seeing the final price of the cart. 
 
-v.	As a user
+### v.	As a user
 I want to set my shipping address
 So that I can get the products delivered to my home
 Confirmation/Acceptance:
@@ -91,7 +91,7 @@ Confirmation/Acceptance:
 •	User revises the total receipt.
 •	User proceeds to checkout.
 
-vi.	As a user
+### vi.	As a user
 I want to set my billing information
 So that I can complete the product delivery by completing payment
 Confirmation/Acceptance:
