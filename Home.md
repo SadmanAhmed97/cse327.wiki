@@ -24,7 +24,7 @@ Users of the system should be able to retrieve product information with the prod
 	Explore the website
 	Signup to create an account and login
 	Logged-in users can add items to cart and proceed to buy by entering their shipping address and billing info.
-The administration has management functionalities:
+The administration will have management functionalities:
 	Customer Functions
 • Check and Update the customer Database
 • Get all order notifications
@@ -55,21 +55,18 @@ Safety and Security Constraints: Since the website is intended for the authentic
 # 3.	REQUIREMENTS
 ## 3.1 Functional Requirements:
 ### i.	As a user
-<br/>I want to login
-<br/>So that, I can access the site and shop for products
+<br/>I want to login/signup and enter shipping address
+<br/>So that, I can access the site and shop for products and get registered as well.
 <br/>Confirmation/Acceptance:
 <br/>•	Input a unique Username and Password.
 <br/>•	If the input is correct then a confirmation message should be sent and a welcome homepage comes in.
 <br/>•	If the required information is not in the websites database system the user can be redirected to forgot password or signup page to add the information manually.
-### ii.	As a user 
-<br/>I want to signup
-<br/>So that, I can register myself and shop for products in the site
-<br/>Confirmation/Acceptance:
-<br/>•	Input Full Name, Date of Birth, Address, Contact number, Email Address.
+<br/>•	(For registration) Input Full Name, Date of Birth, Address, Contact number, Email Address.
 <br/>•	Notification will be sent to the mail address for Identification.
 <br/>•	Add username which would automatically send some suggestions and exception message if a similar username exists.
+<br/>•	For the shipping address, user must enter full address where products will be shipped.
 
-### iii.	As a user 
+### ii.	As a user 
 <br/>I want to keep track of my cart
 <br/>So that, I can add/delete/see items that I want to buy before paying
 <br/>Confirmation/Acceptance:
@@ -78,7 +75,7 @@ Safety and Security Constraints: Since the website is intended for the authentic
 <br/>•	Users can also update/delete items and amount from the cart page.
 <br/>•	Price of each item also given in cart page.
 
-### iv.	As a user
+### iii.	As a user
 <br/>I want to see the total sum of products
 <br/>So that, decide whether to continue with the purchase of the product/s
 <br/>Confirmation/Acceptance:
@@ -87,15 +84,15 @@ Safety and Security Constraints: Since the website is intended for the authentic
 <br/>•	User can see an updated total price with the addition/removal of a greater number of the same items on the cart page.
 <br/>•	User can continue to the billing section and shipping address while seeing the final price of the cart. 
 
-### v.	As a user
-<br/>I want to set my shipping address
-<br/>So that I can get the products delivered to my home
+### iv.	As a user
+<br/>I want to see available products
+<br/>So that, I know if the product or the amount of product that I want to select is available
 <br/>Confirmation/Acceptance:
-<br/>•	User inputs exact shipping details.
-<br/>•	User revises the total receipt.
-<br/>•	User proceeds to checkout.
+<br/>•	Users can see the number of products that they are ordering.
+<br/>•	Users will get a notification message if they try to order more than what is in stock.
+<br/>•	Users cannot order items that are not in stock.
 
-### vi.	As a user
+### v.	As a user
 <br/>I want to set my billing information
 <br/>So that I can complete the product delivery by completing payment
 <br/>Confirmation/Acceptance:
@@ -104,11 +101,22 @@ Safety and Security Constraints: Since the website is intended for the authentic
 <br/>•	User completes payment.
 <br/>•	User receives an email confirmation and a digital receipt.
 
+### vi.	As a user
+<br/>I want to play a game on this website
+<br/>So that I can get earn reward points and avail discounts while shopping
+<br/>Confirmation/Acceptance:
+<br/>•	User chooses a game to play.
+<br/>•	User reaches a certain milestone of the score.
+<br/>•	User earns reward points.
+<br/>•	Certain amount of reward points get the user some discount while shopping on the site.
+
 ## 3.2 Non-Functional requirements:
 •	Security: It must be taken care of to prevent fraudulent or unauthorized access.
 •	Privacy: Restrictions on certain grounds of user authorization.
 •	Scalability and performance: Since Django is highly scalable, these factors are taken well care of in case the website is largely commercialized.
 •	Compatibility: The website is made compatible with all web and mobile browsers.
+
+
 Since this is a small local demo project, there are not many non-functional requirements to be taken care of.
 
 
