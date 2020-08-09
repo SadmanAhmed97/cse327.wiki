@@ -8,8 +8,7 @@ Date: 08-08-2020, LOCATION: Messenger Group Call.
 Agenda: To improve and add user stories and divide work and discuss further implementations.
 
 
-Information Updates/Reminders
-=============================
+### Information Updates/Reminders
 
 *	We have started to work on a project.
 
@@ -17,8 +16,7 @@ Information Updates/Reminders
 
 *	We have created a Trello board, GitHub repository and Slack.
 
-Decisions Needed
-================
+### Decisions Needed
 
 *	Decision about adding user stories as Sir told us to merge 2 of them so we are thinking of adding more 2 developments on them.
 
@@ -27,8 +25,7 @@ Decisions Needed
 *	Work divisions
 
 
-General Items & Updates
-========================
+### General Items & Updates
 
 *	Sadman has already created a repository in GitHub and invited the rest of the team members.
 
