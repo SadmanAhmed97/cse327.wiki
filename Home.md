@@ -5,17 +5,17 @@
 # 1.	INTRODUCTION
 
 ## 1.1	Purpose: 
-The purpose of this project is to build an e-commerce website for an online shop. We will be creating a beautiful UI from which the user may explore the items in the shop and select the preferred items easily. On the client side, the website will have a dashboard where the owner can control the orders and products within their convenience. 
+The purpose of this project is to build an e-commerce website for an online shop. We will be creating a beautiful UI from which the user may explore the items in the shop and select the preferred items easily. On the client-side, the website will have a dashboard where the owner can control the orders and products within their convenience. 
 
 ## 1.2	Intended audience:
 The SRS will be available to the developers and the project managers only. Testers have no use for it as the minor deployment issues which may arise, can be solved by the developers themselves. This is a simple website and there’s not much complexity with it. 
 
 ## 1.3	Intended Use
 The functional requirements of the SRS, i.e. the user stories, will be used collected by the project managers and used by the developers to build the web apps. It will help the developers to understand what the requirements of the client are and build accordingly.
-The non-functional requirements of the SRS i.e. the quality, safety and performance of the website are less important for this project as the targeted users are only local and the expected traffic is also low. Nonetheless, the developers may test the basic non-functional before and after deploying the website.
+The non-functional requirements of the SRS i.e. the quality, safety, and performance of the website are less important for this project as the targeted users are only local and the expected traffic is also low. Nonetheless, the developers may test the basic non-functional before and after deploying the website.
 
 ## 1.4	Product Scope
-The website will be built with a Django framework and on the frontend, we will be using simple HTML5, CSS and JS. In production and to create a website for a universal purpose, there are many complexities involved. Since it is a small demo project and also targeted to the local audience, it is going to be a fairly simple website. The local client will be greatly benefitted as it will help to organize and secure the business. It will also allow greater growth opportunities for the business as a well-structured website can be attractive and easy to promote in ads. 
+The website will be built with a Django framework and on the frontend, we will be using simple HTML5, CSS, and JS. In production and to create a website for a universal purpose, there are many complexities involved. Since it is a small demo project and also targeted to the local audience, it is going to be a fairly simple website. The local client will be greatly benefitted as it will help to organize and secure the business. It will also allow greater growth opportunities for the business as a well-structured website can be attractive and easy to promote in ads. 
 
 # 2.	OVERALL DESCRIPTION
 ## 2.1 User classes and user characteristics:
@@ -23,8 +23,8 @@ Users of the system should be able to retrieve product information with the prod
 	Customers can
 	Explore the website
 	Signup to create an account and login
-	Logged in users can add items to cart and proceed to buy by entering their shipping address and billing info.
-Administration have management functionalities:
+	Logged-in users can add items to cart and proceed to buy by entering their shipping address and billing info.
+The administration has management functionalities:
 	Customer Functions
 • Check and Update the customer Database
 • Get all order notifications
@@ -37,7 +37,7 @@ Administration have management functionalities:
 • Calculate Overall sales  
 
 ## 2.2 User needs:
-	Easy to use: User friendly UI, so it will be easily accessible with simpler buttons and less information. Full description of the product will be given if the user needs details of the product.   
+	Easy to use: User-friendly UI, so it will be easily accessible with simpler buttons and less information. A full description of the product will be given if the user needs details of the product.   
 
 ## 2.3 Operating environment:
 	To access the website, one needs access to login or register themselves using a browser from their Personal computers or a mobile device. 
@@ -105,7 +105,7 @@ Safety and Security Constraints: Since the website is intended for the authentic
 <br/>•	User receives an email confirmation and a digital receipt.
 
 ## 3.2 Non-Functional requirements:
-•	Security: It must be taken care to prevent fraudulent or unauthorized access.
+•	Security: It must be taken care of to prevent fraudulent or unauthorized access.
 •	Privacy: Restrictions on certain grounds of user authorization.
 •	Scalability and performance: Since Django is highly scalable, these factors are taken well care of in case the website is largely commercialized.
 •	Compatibility: The website is made compatible with all web and mobile browsers.
