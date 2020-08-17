@@ -1,1 +1,0 @@
-![](<img src="images/UseCaseDiagramG8.png">)
