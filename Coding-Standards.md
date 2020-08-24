@@ -1,9 +1,9 @@
 ### 1.	Use Pascal casing for Class names 
 
-<br/>public class HelloWorld
-<br/>{
-<br/>	...
-<br/>}
+public class HelloWorld
+<br/>    {
+<br/>    	...
+<br/>    }
 
 ### 2.	Use Pascal casing for Method names 
 
