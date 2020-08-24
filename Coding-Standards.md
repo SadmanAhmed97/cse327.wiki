@@ -1,25 +1,25 @@
 ### 1.	Use Pascal casing for Class names 
 
 public class HelloWorld
-<br/>    {
-<br/>    	...
-<br/>    }
+  >        {
+  >             ...
+  >        }
 
 ### 2.	Use Pascal casing for Method names 
 
-<br/>void SayHello (string name)
-<br/>{
-<br/>	...
-<br/>}
+void SayHello (string name)
+>         {
+>	        ...
+>         }
 
 ### 3.	Use Camel casing for variables and method parameters 
 
-<br/>int totalCount = 0;
-<br/>void SayHello (string name)
-<br/>{
-<br/>	string fullMessage = "Hello " + name;
-<br/>	...
-<br/>}
+> <br/>   int totalCount = 0;
+> <br/>          void SayHello (string name)
+> <br/>            {
+> <br/>	            string fullMessage = "Hello " + name;
+> <br/>	            ...
+> <br/>            }
 
 ### 4.	Use Meaningful, descriptive words to name variables. Do not use abbreviations. 
 
