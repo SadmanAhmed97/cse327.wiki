@@ -1,0 +1,1 @@
+Class diagram is given in Trello and slack
